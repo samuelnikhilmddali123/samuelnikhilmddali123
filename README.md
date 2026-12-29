@@ -59,9 +59,19 @@ I create **practical, user-focused applications**, connecting polished interface
 
 <div align="center">
 
-<img src="./assets/animated-toolkit.svg" width="100%" alt="Animated developer toolkit" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=18&amp;duration=2500&amp;pause=900&amp;color=00D9FF&amp;center=true&amp;vCenter=true&amp;width=600&amp;lines=Frontend+%26+Languages;Backend%2C+Data+%26+Mobile;Workflow+%26+Hardware" alt="Developer toolkit" />
 
-<sub>✦ A living snapshot of the technologies I work with and explore ✦</sub>
+**Frontend & Languages**
+
+<img src="https://skillicons.dev/icons?i=js,ts,python,html,css,react,nextjs,tailwind&amp;theme=dark" alt="JavaScript, TypeScript, Python, HTML, CSS, React, Next.js, Tailwind" />
+
+**Backend, Data & Mobile**
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,postgres,flutter,androidstudio&amp;theme=dark" alt="Node.js, Express, MongoDB, MySQL, PostgreSQL, Flutter, Android Studio" />
+
+**Workflow & Hardware**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,cloudflare,arduino&amp;theme=dark" alt="Git, GitHub, VS Code, Vercel, Cloudflare, Arduino" />
 
 </div>
 

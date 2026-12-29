@@ -1,6 +1,9 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/samuelnikhilmddali123/samuelnikhilmddali123/main/assets/engineering-banner.svg" width="100%" alt="Nikhil Maddali — Full Stack Developer" />
+<img src="https://raw.githubusercontent.com/samuelnikhilmddali123/samuelnikhilmddali123/main/assets/developer-studio.gif" width="350" alt="Animated illustration of a developer working at a futuristic coding workstation" />
+
+<h1>Nikhil Maddali</h1>
+<p><strong>Full Stack Developer</strong> &nbsp;·&nbsp; Web, Mobile &amp; Intelligent Systems</p>
 
 <a href="https://github.com/samuelnikhilmddali123">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=3200&pause=1000&color=00D9FF&center=true&vCenter=true&repeat=true&width=760&height=65&lines=Building+web+%26+mobile+experiences;From+idea+to+production-ready+software;Exploring+AI%2C+computer+vision+%26+IoT;Learning.+Building.+Improving." alt="Animated developer introduction" />

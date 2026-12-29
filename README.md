@@ -1,86 +1,150 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:0D1117,45:164E63,100:00D9FF&text=NIKHIL%20MADDALI&fontColor=FFFFFF&fontSize=48&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Mobile%20Apps%20%7C%20Intelligent%20Systems&descAlignY=59&descSize=16&animation=fadeIn" width="100%" alt="Nikhil Maddali banner" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080B16,35:102343,70:45318C,100:00CFFF&height=250&section=header&text=NIKHIL%20MADDALI&fontSize=52&fontColor=FFFFFF&fontAlignY=35&desc=FULL%20STACK%20DEVELOPER%20%7C%20PRODUCT%20BUILDER&descSize=17&descAlignY=56&animation=fadeIn" alt="Nikhil Maddali — Full Stack Developer" />
 
-### Building modern digital experiences, from idea to deployment.
+<a href="https://github.com/samuelnikhilmddali123">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=3200&pause=1000&color=00D9FF&center=true&vCenter=true&repeat=true&width=760&height=65&lines=Building+web+%26+mobile+experiences;From+idea+to+production-ready+software;Exploring+AI%2C+computer+vision+%26+IoT;Learning.+Building.+Improving." alt="Animated developer introduction" />
+</a>
 
-[![Portfolio](https://img.shields.io/badge/Explore-My%20Portfolio-00D9FF?style=for-the-badge&logo=vercel&logoColor=black)](https://github.com/samuelnikhilmddali123/portfolio)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/samuelnikhilmddali123)
-[![Email](https://img.shields.io/badge/Contact-Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:samuelnikhilmddali123@gmail.com)
+<br />
+
+<a href="https://github.com/samuelnikhilmddali123?tab=followers"><img src="https://img.shields.io/github/followers/samuelnikhilmddali123?label=Followers&style=for-the-badge&logo=github&logoColor=white&color=8B5CF6" alt="GitHub followers" /></a>
+<a href="https://github.com/samuelnikhilmddali123?tab=repositories"><img src="https://img.shields.io/badge/Explore-My%20Projects-00D9FF?style=for-the-badge&logo=github&logoColor=black" alt="Explore projects" /></a>
+<a href="mailto:samuelnikhilmddali123@gmail.com"><img src="https://img.shields.io/badge/Let's-Connect-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact by email" /></a>
+
+<br /><br />
+
+<sub>✦ Developer in India &nbsp; • &nbsp; Web + Mobile + Backend &nbsp; • &nbsp; Curious about intelligent systems ✦</sub>
 
 </div>
 
-## 👨‍💻 About Me
+---
 
-I'm **Nikhil Maddali**, a full-stack developer based in India, building web applications, mobile experiences, backend services, and connected systems. I enjoy taking products from **interface design and architecture** to **integration, testing, and deployment**.
+## ⚡ The developer behind the code
 
-- 🔭 Working across **full-stack web apps**, **React Native / Expo**, and **real-time systems**.
-- 🧠 Exploring **computer vision**, **face-recognition workflows**, **IoT**, and **AI-powered tools**.
-- ⚡ Focused on practical engineering: reliable APIs, thoughtful UX, and maintainable code.
-- 🤝 Interested in collaborating on ambitious, useful software products.
+```typescript
+const nikhil = {
+  role: "Full Stack Developer",
+  location: "India",
+  interests: ["Web & Mobile", "AI & Computer Vision", "IoT"],
+  approach: "Design. Build. Test. Ship.",
+  mindset: "Always learning, always building."
+};
+```
 
-## 🛠️ Technology Stack
+I create **practical, user-focused applications**, connecting polished interfaces with APIs, databases, mobile platforms, and hardware integrations. I enjoy solving real-world problems and turning early concepts into working products.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🔭 Currently building
+- Full-stack web platforms
+- React Native / Expo apps
+- Ordering and e-commerce systems
+
+</td>
+<td width="50%" valign="top">
+
+### 🧠 Exploring
+- Computer vision and recognition flows
+- Connected devices and IoT
+- Automation and AI-assisted development
+
+</td>
+</tr>
+</table>
+
+## 🧰 My developer toolkit
 
 <div align="center">
 
-**Languages & Frontend**
+**Frontend & Languages**
 
-<img src="https://skillicons.dev/icons?i=js,ts,python,html,css,react,nextjs,tailwind&theme=dark" alt="JavaScript, TypeScript, Python, HTML, CSS, React, Next.js and Tailwind CSS" />
+<img src="https://skillicons.dev/icons?i=js,ts,python,html,css,react,nextjs,tailwind&theme=dark&perline=8" alt="Frontend and languages" />
 
-**Backend, Mobile & Data**
+**Backend, Data & Mobile**
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,postgres,flutter,androidstudio&theme=dark" alt="Node.js, Express, MongoDB, MySQL, PostgreSQL, Flutter and Android Studio" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,postgres,flutter,androidstudio&theme=dark&perline=7" alt="Backend, database and mobile tools" />
 
-**Development Tools**
+**Workflow & Hardware**
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,cloudflare,arduino&theme=dark" alt="Git, GitHub, VS Code, Vercel, Cloudflare and Arduino" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,cloudflare,arduino&theme=dark&perline=6" alt="Developer tools" />
 
 </div>
 
-## 🚀 Selected Work
-
-| Project | What it explores | Repository |
-|:--|:--|:--|
-| 🍽️ **Restaurant & Ordering Experiences** | Digital restaurant and ordering application development | [restaurant](https://github.com/samuelnikhilmddali123/restaurant) |
-| 🛍️ **GharSansar** | E-commerce application and backend workflows | [App](https://github.com/samuelnikhilmddali123/gharsansar-app) · [Backend](https://github.com/samuelnikhilmddali123/gharsansar_backend) |
-| 🪙 **Sai Balaji Silver Works** | Commerce-focused mobile application | [Mobile App](https://github.com/samuelnikhilmddali123/sai-balaji-silver-app) |
-| 🎙️ **Cortana Assistant** | Python-based personal voice assistant experiments | [cortana](https://github.com/samuelnikhilmddali123/cortana) |
-| 📊 **Monthly Bills** | Everyday expense and bill management | [monthly-bills](https://github.com/samuelnikhilmddali123/monthly-bills) |
-| 🌐 **Portfolio** | Personal developer portfolio | [portfolio](https://github.com/samuelnikhilmddali123/portfolio) |
-
-## 📈 GitHub Activity
+## ✨ Selected projects
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=samuelnikhilmddali123&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=C9D1D9" height="165" alt="GitHub overview" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=samuelnikhilmddali123&layout=compact&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=C9D1D9&langs_count=8" height="165" alt="Most used languages" />
+<a href="https://github.com/samuelnikhilmddali123/gharsansar-app">
+<img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=samuelnikhilmddali123&repo=gharsansar-app&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=8B5CF6" alt="GharSansar app repository card" />
+</a>
+<a href="https://github.com/samuelnikhilmddali123/sai-balaji-silver-app">
+<img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=samuelnikhilmddali123&repo=sai-balaji-silver-app&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=8B5CF6" alt="Sai Balaji Silver app repository card" />
+</a>
 
-<img src="https://streak-stats.demolab.com?user=samuelnikhilmddali123&theme=transparent&hide_border=true&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF" alt="GitHub contribution streak" />
+<a href="https://github.com/samuelnikhilmddali123/restaurant">
+<img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=samuelnikhilmddali123&repo=restaurant&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=8B5CF6" alt="Restaurant repository card" />
+</a>
+<a href="https://github.com/samuelnikhilmddali123/cortana">
+<img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=samuelnikhilmddali123&repo=cortana&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=8B5CF6" alt="Cortana assistant repository card" />
+</a>
 
 </div>
 
-## 🐍 Animated Contribution Journey
+<details>
+<summary><b>📂 Explore more of my work</b></summary>
+<br />
+
+| Project | Focus |
+|:--|:--|
+| [GharSansar Backend](https://github.com/samuelnikhilmddali123/gharsansar_backend) | E-commerce backend services |
+| [Monthly Bills](https://github.com/samuelnikhilmddali123/monthly-bills) | Expense tracking and bills |
+| [Portfolio](https://github.com/samuelnikhilmddali123/portfolio) | Developer portfolio |
+| [E3 Tab Backend](https://github.com/samuelnikhilmddali123/e3-tab-backend) | Backend for connected workflows |
+
+</details>
+
+## 📊 GitHub at a glance
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=samuelnikhilmddali123&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=8B5CF6&text_color=C9D1D9" alt="GitHub statistics" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=samuelnikhilmddali123&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=C9D1D9" alt="Top languages" />
+
+<br />
+
+<img width="65%" src="https://streak-stats.demolab.com?user=samuelnikhilmddali123&theme=tokyonight&hide_border=true&background=0D1117&ring=00D9FF&fire=8B5CF6&currStreakLabel=00D9FF" alt="Contribution streak" />
+
+</div>
+
+## 🐍 Watch my contributions come alive
 
 <div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/samuelnikhilmddali123/samuelnikhilmddali123/output/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/samuelnikhilmddali123/samuelnikhilmddali123/output/github-contribution-grid-snake.svg" />
-  <img alt="Animated snake traveling across my GitHub contribution graph" src="https://raw.githubusercontent.com/samuelnikhilmddali123/samuelnikhilmddali123/output/github-contribution-grid-snake-dark.svg" width="100%" />
+  <img width="100%" src="https://raw.githubusercontent.com/samuelnikhilmddali123/samuelnikhilmddali123/output/github-contribution-grid-snake-dark.svg" alt="Animated snake moving across the contribution graph" />
 </picture>
 
-*An animated snake makes its way through my contributions. Automatically refreshed daily.*
+<sub>✧ Animated contributions, regenerated automatically by GitHub Actions ✧</sub>
 
 </div>
 
-## 💬 Let's Connect
-
-I'm always interested in discussing **full-stack engineering, mobile applications, computer vision, and creative product ideas**.
+## 🤝 Let's build something great
 
 <div align="center">
 
-**[View repositories](https://github.com/samuelnikhilmddali123?tab=repositories) · [Explore portfolio](https://github.com/samuelnikhilmddali123/portfolio) · [Email me](mailto:samuelnikhilmddali123@gmail.com)**
+Have an interesting product idea or engineering challenge? **Let's connect.**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=100&color=0:0D1117,50:164E63,100:00D9FF" width="100%" alt="Footer accent" />
+<a href="mailto:samuelnikhilmddali123@gmail.com"><img src="https://img.shields.io/badge/Email-Me-00D9FF?style=for-the-badge&logo=gmail&logoColor=black" alt="Email me" /></a>
+<a href="https://github.com/samuelnikhilmddali123/portfolio"><img src="https://img.shields.io/badge/View-Portfolio-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio repository" /></a>
+<a href="https://github.com/samuelnikhilmddali123?tab=repositories"><img src="https://img.shields.io/badge/See-All%20Repositories-24292F?style=for-the-badge&logo=github&logoColor=white" alt="All repositories" /></a>
+
+<br />
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=130&color=0:080B16,35:102343,70:45318C,100:00CFFF" alt="Decorative footer" />
 
 </div>

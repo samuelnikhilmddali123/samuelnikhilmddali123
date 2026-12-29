@@ -1,12 +1,6 @@
 <div align="center">
 
-<sub> S O F T W A R E &nbsp; / &nbsp; E N G I N E E R I N G </sub>
-
-# Nikhil Maddali
-
-**Full Stack Developer · Product Builder**
-
-Web applications · Mobile experiences · Backend systems
+<img src="https://raw.githubusercontent.com/samuelnikhilmddali123/samuelnikhilmddali123/main/assets/engineering-banner.svg" width="100%" alt="Nikhil Maddali — Full Stack Developer" />
 
 <a href="https://github.com/samuelnikhilmddali123">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=3200&pause=1000&color=00D9FF&center=true&vCenter=true&repeat=true&width=760&height=65&lines=Building+web+%26+mobile+experiences;From+idea+to+production-ready+software;Exploring+AI%2C+computer+vision+%26+IoT;Learning.+Building.+Improving." alt="Animated developer introduction" />

@@ -73,25 +73,58 @@ I create **practical, user-focused applications**, connecting polished interface
 
 </div>
 
-## ✨ Selected projects
+## ✨ Featured work
 
-<div align="center">
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<a href="https://github.com/samuelnikhilmddali123/gharsansar-app">
-<img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=samuelnikhilmddali123&repo=gharsansar-app&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=8B5CF6" alt="GharSansar app repository card" />
-</a>
-<a href="https://github.com/samuelnikhilmddali123/sai-balaji-silver-app">
-<img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=samuelnikhilmddali123&repo=sai-balaji-silver-app&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=8B5CF6" alt="Sai Balaji Silver app repository card" />
-</a>
+### 🛍️ [GharSansar](https://github.com/samuelnikhilmddali123/gharsansar-app)
 
-<a href="https://github.com/samuelnikhilmddali123/restaurant">
-<img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=samuelnikhilmddali123&repo=restaurant&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=8B5CF6" alt="Restaurant repository card" />
-</a>
-<a href="https://github.com/samuelnikhilmddali123/cortana">
-<img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=samuelnikhilmddali123&repo=cortana&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=8B5CF6" alt="Cortana assistant repository card" />
-</a>
+**E-commerce · Mobile app**
 
-</div>
+Shopping experiences, product discovery and commerce workflows.
+
+[Explore application](https://github.com/samuelnikhilmddali123/gharsansar-app) · [Backend](https://github.com/samuelnikhilmddali123/gharsansar_backend)
+
+</td>
+<td width="50%" valign="top">
+
+### 💎 [Sai Balaji Silver Works](https://github.com/samuelnikhilmddali123/sai-balaji-silver-app)
+
+**Commerce · Mobile app**
+
+A specialized shopping experience for silver products.
+
+[Explore repository](https://github.com/samuelnikhilmddali123/sai-balaji-silver-app)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🍽️ [Restaurant Platform](https://github.com/samuelnikhilmddali123/restaurant)
+
+**Restaurant tech · Ordering**
+
+Digital ordering experiences and restaurant-focused workflows.
+
+[Explore repository](https://github.com/samuelnikhilmddali123/restaurant)
+
+</td>
+<td width="50%" valign="top">
+
+### 🎙️ [Cortana Voice Assistant](https://github.com/samuelnikhilmddali123/cortana)
+
+**Python · Automation**
+
+Personal voice-assistant experiments and desktop automation.
+
+[Explore repository](https://github.com/samuelnikhilmddali123/cortana)
+
+</td>
+</tr>
+</table>
 
 <details>
 <summary><b>📂 Explore more of my work</b></summary>
@@ -106,16 +139,13 @@ I create **practical, user-focused applications**, connecting polished interface
 
 </details>
 
-## 📊 GitHub at a glance
+## 📈 Development activity
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=samuelnikhilmddali123&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=8B5CF6&text_color=C9D1D9" alt="GitHub statistics" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=samuelnikhilmddali123&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=C9D1D9" alt="Top languages" />
+**Real work. Consistent learning. Continuous improvement.**
 
-<br />
-
-<img width="65%" src="https://streak-stats.demolab.com?user=samuelnikhilmddali123&theme=tokyonight&hide_border=true&background=0D1117&ring=00D9FF&fire=8B5CF6&currStreakLabel=00D9FF" alt="Contribution streak" />
+[**View contributions**](https://github.com/samuelnikhilmddali123?tab=overview) &nbsp;·&nbsp; [**Browse repositories**](https://github.com/samuelnikhilmddali123?tab=repositories) &nbsp;·&nbsp; [**Follow on GitHub**](https://github.com/samuelnikhilmddali123?tab=followers)
 
 </div>
 

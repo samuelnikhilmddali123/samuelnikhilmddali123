@@ -59,7 +59,7 @@ I create **practical, user-focused applications**, connecting polished interface
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/samuelnikhilmddali123/samuelnikhilmddali123/main/assets/animated-toolkit.svg" width="100%" alt="Animated neon developer toolkit showing JavaScript, TypeScript, Python, HTML, CSS, React, Next.js, Tailwind, Node.js, Express, MongoDB, MySQL, PostgreSQL, Flutter, Android, Git, GitHub, VS Code, Vercel, Cloudflare and Arduino" />
+<img src="./assets/animated-toolkit.svg" width="100%" alt="Animated developer toolkit" />
 
 <sub>✦ A living snapshot of the technologies I work with and explore ✦</sub>
 

@@ -59,17 +59,9 @@ I create **practical, user-focused applications**, connecting polished interface
 
 <div align="center">
 
-**Frontend & Languages**
+<img src="https://raw.githubusercontent.com/samuelnikhilmddali123/samuelnikhilmddali123/main/assets/animated-toolkit.svg" width="100%" alt="Animated neon developer toolkit showing JavaScript, TypeScript, Python, HTML, CSS, React, Next.js, Tailwind, Node.js, Express, MongoDB, MySQL, PostgreSQL, Flutter, Android, Git, GitHub, VS Code, Vercel, Cloudflare and Arduino" />
 
-<img src="https://skillicons.dev/icons?i=js,ts,python,html,css,react,nextjs,tailwind&theme=dark&perline=8" alt="Frontend and languages" />
-
-**Backend, Data & Mobile**
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,postgres,flutter,androidstudio&theme=dark&perline=7" alt="Backend, database and mobile tools" />
-
-**Workflow & Hardware**
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,cloudflare,arduino&theme=dark&perline=6" alt="Developer tools" />
+<sub>✦ A living snapshot of the technologies I work with and explore ✦</sub>
 
 </div>
 

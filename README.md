@@ -1,6 +1,12 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080B16,35:102343,70:45318C,100:00CFFF&height=250&section=header&text=NIKHIL%20MADDALI&fontSize=52&fontColor=FFFFFF&fontAlignY=35&desc=FULL%20STACK%20DEVELOPER%20%7C%20PRODUCT%20BUILDER&descSize=17&descAlignY=56&animation=fadeIn" alt="Nikhil Maddali — Full Stack Developer" />
+<sub> S O F T W A R E &nbsp; / &nbsp; E N G I N E E R I N G </sub>
+
+# Nikhil Maddali
+
+**Full Stack Developer · Product Builder**
+
+Web applications · Mobile experiences · Backend systems
 
 <a href="https://github.com/samuelnikhilmddali123">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=3200&pause=1000&color=00D9FF&center=true&vCenter=true&repeat=true&width=760&height=65&lines=Building+web+%26+mobile+experiences;From+idea+to+production-ready+software;Exploring+AI%2C+computer+vision+%26+IoT;Learning.+Building.+Improving." alt="Animated developer introduction" />

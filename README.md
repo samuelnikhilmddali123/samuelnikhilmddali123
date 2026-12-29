@@ -59,6 +59,20 @@ I'm **Nikhil Maddali**, a full-stack developer based in India, building web appl
 
 </div>
 
+## 🐍 Animated Contribution Journey
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/samuelnikhilmddali123/samuelnikhilmddali123/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/samuelnikhilmddali123/samuelnikhilmddali123/output/github-contribution-grid-snake.svg" />
+  <img alt="Animated snake traveling across my GitHub contribution graph" src="https://raw.githubusercontent.com/samuelnikhilmddali123/samuelnikhilmddali123/output/github-contribution-grid-snake-dark.svg" width="100%" />
+</picture>
+
+*An animated snake makes its way through my contributions. Automatically refreshed daily.*
+
+</div>
+
 ## 💬 Let's Connect
 
 I'm always interested in discussing **full-stack engineering, mobile applications, computer vision, and creative product ideas**.
